@@ -208,9 +208,9 @@
   ],
   "first_run": false,
   "alerted_outage": false,
-  "fails": 2,
+  "fails": 3,
   "max_id": "2136047079999066118",
-  "last_run": "2026-12-27 23:42:07 +0000",
+  "last_run": "2026-12-28 03:22:47 +0000",
   "push_fails": 0,
   "alerted_push": false
 }
